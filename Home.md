@@ -1,4 +1,4 @@
-### Kidney Stone Dataset – Model Training & XAI
+### **                                            Kidney Stone Dataset – Model Training & XAI**
 
 1. Data Preparation
 
